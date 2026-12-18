@@ -1,5 +1,12 @@
 <!doctype html><html lang="de"><head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Patience 52 / Tarot 78</title><style>
-*{box-sizing:border-box}body{margin:0;background:#103c30;color:#fff;font:15px system-ui,sans-serif}header{padding:12px;background:#092a22;display:flex;flex-wrap:wrap;gap:8px;align-items:center}h1{font-size:20px;margin:0 10px 0 0}button,select{font:inherit;border:0;border-radius:6px;padding:9px;background:#f8e7bb;color:#17352d}input[type=file]{max-width:180px}#message{padding:10px;background:#205846}#board{padding:12px;min-height:75vh;background:radial-gradient(#236b51,#12503e);overflow-x:auto}#top{display:flex;justify-content:space-between;gap:12px;min-width:365px}.group{display:flex;gap:5px}.slot{width:clamp(43px,11vw,85px);height:clamp(65px,16vw,125px);border:2px dashed #ffffff80;border-radius:7px;display:flex;align-items:center;justify-content:center;position:relative;cursor:pointer;flex-shrink:0;user-select:none;isolation:isolate}.card{background:#fff9eb;color:#222;border:1px solid #aaa;box-shadow:0 2px 4px #0006;overflow:hidden}.card img,.back img{width:100%;height:100%;object-fit:contain}.red{color:#b21b2c}.back{background:repeating-linear-gradient(45deg,#234d80 0 8px,#f5e4bf 8px 10px,#234d80 10px 18px);border:3px solid #eee0bc;overflow:hidden}.back.has-image{background:#fff;border:1px solid #aaa}.chosen{outline:3px solid #ffdf59;z-index:100!important}.label{text-align:center;font-size:clamp(13px,3vw,24px);font-weight:bold}#columns{display:grid;grid-template-columns:repeat(7,minmax(43px,1fr));gap:4px;min-width:365px;margin-top:24px}.column{position:relative;min-height:410px}.column .slot{position:absolute;left:0;top:0}#gallery{display:flex;flex-wrap:wrap;gap:7px;margin-top:15px}#gallery .slot{position:relative}.note{opacity:.85;font-size:13px;margin:14px 0}.tag{position:absolute;right:2px;bottom:2px;font-size:11px;font-weight:800;padding:1px 3px;border-radius:3px;z-index:2;pointer-events:none}.tag.red-tag{color:white;background:#b80018}.tag.black-tag{color:white;background:#111}.tag.major-tag{color:#111;background:white}.tag.off{display:none}#columns.tarot{grid-template-columns:repeat(8,minmax(43px,1fr));min-width:400px}#top.tarot{min-width:400px}button:focus-visible,.slot:focus-visible{outline:3px solid yellow}
+*{box-sizing:border-box}body{margin:0;padding-top:11vh;background:#103c30;color:#fff;font:15px system-ui,sans-serif}header{padding:8px 10px;background:#092a22;display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center}h1{font-size:18px;margin:0 6px 0 0;line-height:1.2}header label{display:inline-flex;align-items:center;gap:5px;font-size:13px;white-space:nowrap}button,select{font:inherit;font-size:13px;border:0;border-radius:6px;padding:6px 9px;background:#f8e7bb;color:#17352d}input[type=file]{max-width:135px;font-size:12px}#message{padding:10px;background:#205846}#board{padding:12px;min-height:auto;background:radial-gradient(#236b51,#12503e);overflow-x:auto}#top{display:flex;justify-content:space-between;gap:12px;min-width:365px}.group{display:flex;gap:5px}.slot{width:clamp(43px,11vw,85px);height:clamp(65px,16vw,125px);border:2px dashed #ffffff80;border-radius:7px;display:flex;align-items:center;justify-content:center;position:relative;cursor:pointer;flex-shrink:0;user-select:none;isolation:isolate}.card{background:#fff9eb;color:#222;border:1px solid #aaa;box-shadow:0 2px 4px #0006;overflow:hidden}.card img,.back img{width:100%;height:100%;object-fit:contain}.red{color:#b21b2c}.back{background:repeating-linear-gradient(45deg,#234d80 0 8px,#f5e4bf 8px 10px,#234d80 10px 18px);border:3px solid #eee0bc;overflow:hidden}.back.has-image{background:#fff;border:1px solid #aaa}.chosen{outline:3px solid #ffdf59;z-index:100!important}.label{text-align:center;font-size:clamp(13px,3vw,24px);font-weight:bold}#columns{display:grid;grid-template-columns:repeat(7,minmax(43px,1fr));gap:4px;min-width:365px;margin-top:24px}.column{position:relative;min-height:300px}.column .slot{position:absolute;left:0;top:0}#gallery{display:flex;flex-wrap:wrap;gap:7px;margin-top:15px}#gallery .slot{position:relative}.note{opacity:.85;font-size:13px;margin:14px 0}.tag{position:absolute;right:2px;bottom:2px;font-size:11px;font-weight:800;padding:1px 3px;border-radius:3px;z-index:2;pointer-events:none}.tag.red-tag{color:white;background:#b80018}.tag.black-tag{color:white;background:#111}.tag.major-tag{color:#111;background:white}.tag.off{display:none}#columns.tarot{grid-template-columns:repeat(8,minmax(43px,1fr));min-width:400px}#top.tarot{min-width:400px}button:focus-visible,.slot:focus-visible{outline:3px solid yellow}
+
+@media (max-width:600px){
+ h1{font-size:16px;margin-right:4px}
+ button,select{padding:5px 8px;font-size:12px}
+ header label{font-size:12px}
+ input[type=file]{max-width:112px}
+}
 
 /* Enges Android-Hochformat: alle acht Spalten ohne Mindestbreite */
 @media (orientation:portrait) and (max-width:600px){
@@ -13,7 +20,57 @@
  #top.tarot .slot{width:calc((100vw - 34px)/8);height:auto;aspect-ratio:0.68}
  .tag{font-size:9px;padding:1px 2px;right:1px;bottom:1px}
 }
-</style></head><body><header><h1>🃏 Patience</h1><label>Spiel <select id="mode"><option value="classic">Klondike 52</option><option value="tarot">Tarot 78 (Test)</option></select></label><label><input id="overlay" type="checkbox" checked> Kürzel</label><button id="new">Neues Spiel</button><button id="undo">Rückgängig</button><button id="view">Deckübersicht</button><label>Deck <select id="deck"><option value="demo">Demo (52)</option><option value="tarot-demo">Demo Tarot (78)</option></select></label><label>Eigene Bilder <input id="files" type="file" accept="image/png,image/jpeg" webkitdirectory multiple></label></header><div id="folderHint" style="padding:7px 12px;background:#123e32;font-size:13px" aria-live="polite">Letzter Kartenordner: keiner gespeichert</div><div id="message" role="status">Lade Demo-Deck …</div><main id="board"></main>
+
+.absperrband {
+    /* Positionierung und Maße */
+    position: fixed;   /* Fixiert das Band im Sichtfeld, scrollt nicht mit */
+    top: 5vh;          /* 5% Abstand zur Oberkante des Sichtfelds */
+    left: 0;
+    width: 100%;       /* Volle Breite */
+    height: 5vh;       /* 5% der Höhe des Sichtfelds */
+    z-index: 1000;     /* Hält das Band über den Karten */
+    pointer-events: none; /* Lässt Klicks auf Elemente dahinter durch */
+
+    /* Zentriert den .bau-text horizontal und vertikal */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    /* Der rot-weiße Streifeneffekt (45 Grad Neigung) */
+    background: linear-gradient(
+        135deg,
+        #d32f2f, #d32f2f 25%,
+        #ffffff 25%, #ffffff 50%,
+        #d32f2f 50%, #d32f2f 75%,
+        #ffffff 75%, #ffffff 100%
+    );
+    
+    /* Bestimmt, wie breit die einzelnen Streifenabfolgen sind */
+    background-size: 80px 80px; 
+    
+    /* Optional: Ein leichter Schatten für einen realistischeren 3D-Effekt */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+}
+
+.bau-text {
+    color: #ffffff;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    background-color: rgba(0, 0, 0, 0.75); 
+    padding: 2px 15px;
+    border-radius: 4px;
+    font-size: 2vh; 
+    box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+</style>
+</head>
+  <body>
+    <div class="absperrband">
+      <span class="bau-text">Under Construction</span>
+    </div>
+
+    <header><h1>🃏 Patience</h1><label>Spiel <select id="mode"><option value="classic">Klondike 52</option><option value="tarot">Tarot 78 (Test)</option></select></label><label><input id="overlay" type="checkbox" checked> Kürzel</label><button id="new">Neues Spiel</button><button id="undo">Rückgängig</button><button id="view">Deckübersicht</button><label>Deck <select id="deck"><option value="demo">Demo (52)</option><option value="tarot-demo">Demo Tarot (78)</option></select></label><label>Eigene Bilder <input id="files" type="file" accept="image/png,image/jpeg" webkitdirectory multiple></label></header><div id="folderHint" style="padding:7px 12px;background:#123e32;font-size:13px" aria-live="polite">Letzter Kartenordner: keiner gespeichert</div><div id="message" role="status">Lade Demo-Deck …</div><main id="board"></main>
 <script>
 (()=>{'use strict';
 const $=id=>document.getElementById(id),suits=['h','d','s','cl'],ranks=[...Array.from({length:10},(_,i)=>String(i+1).padStart(2,'0')),'j','q','k'],tarotSuits=['w','c','s','p'],tarotRanks=[...Array.from({length:10},(_,i)=>String(i+1).padStart(2,'0')),'p','kn','q','k'];
@@ -37,7 +94,7 @@ function rememberFolder(files){if(!files.length)return;const relative=files[0].w
 
 function backFile(){return backs.get($('deck').value)||null}
 function addBack(el){const file=backFile();if(!file)return;el.classList.add('has-image');let img=document.createElement('img');img.alt='Kartenrückseite';img.src=urlFor(file);img.onerror=()=>{el.classList.remove('has-image');img.remove()};el.append(img)}
-function card(c,up=true){const el=document.createElement('div');el.className='slot '+(up?'card':'back')+(up&&red(c.suit)?' red':'');el.tabIndex=0;if(!up){addBack(el);return el}if(c.file){const img=document.createElement('img');img.alt=c.key;img.src=urlFor(c.file);img.onerror=()=>img.replaceWith(document.createTextNode(c.key));el.append(img)}else{let d=document.createElement('div');d.className='label';d.textContent=(symbol[c.suit]||c.suit)+' '+(c.rank==='01'?'A':c.rank==='j'?'J':c.rank==='q'?'Q':c.rank==='k'?'K':/^\d+$/.test(c.rank)?Number(c.rank):c.rank);el.append(d)}const badge=document.createElement('span');badge.className='tag '+(c.suit==='g'?'major-tag':red(c.suit)?'red-tag':'black-tag')+($('overlay').checked?'':' off');badge.textContent=c.suit+' '+(c.suit!=='g'&&/^0[0-9]$/.test(c.rank)?Number(c.rank):c.rank);el.append(badge);return el}
+function card(c,up=true){const el=document.createElement('div');el.className='slot '+(up?'card':'back')+(up&&red(c.suit)?' red':'');el.tabIndex=0;if(!up){addBack(el);return el}if(c.file){const img=document.createElement('img');img.alt=c.key;img.src=urlFor(c.file);img.onerror=()=>img.replaceWith(document.createTextNode(c.key));el.append(img)}else{let d=document.createElement('div');d.className='label';const suitText=(state?.tarot&&c.suit==='s')?'S':(symbol[c.suit]||c.suit);d.textContent=suitText+' '+(c.rank==='01'?'A':c.rank==='j'?'J':c.rank==='q'?'Q':c.rank==='k'?'K':/^\d+$/.test(c.rank)?Number(c.rank):c.rank);el.append(d)}const badge=document.createElement('span');badge.className='tag '+(c.suit==='g'?'major-tag':red(c.suit)?'red-tag':'black-tag')+($('overlay').checked?'':' off');badge.textContent=c.suit+' '+(c.suit!=='g'&&/^0[0-9]$/.test(c.rank)?Number(c.rank):c.rank);el.append(badge);return el}
 function click(el,fn){el.addEventListener('click',fn);el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();fn()}})}
 function copy(){return {cards:state.cards,valid:state.valid,tarot:state.tarot,cols:state.cols.map(a=>a.slice()),found:state.found.map(a=>a.slice()),stock:state.stock.slice(),waste:state.waste.slice(),up:new Set(state.up)}}
 function save(){previous.push(copy());if(previous.length>100)previous.shift()}
@@ -81,4 +138,11 @@ async function loadBundledDecks(){
 
 window.addEventListener('pagehide',()=>{for(let u of urls.values())URL.revokeObjectURL(u);urls.clear()});restoreFolder();start();loadBundledDecks();
 })();
-</script></body></html>
+</script>
+
+<a href="https://www.buymeacoffee.com/khz66" target="_blank">
+    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-DFFF00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black"
+         alt="Buy Me A Coffee">
+</a>
+  </body>
+</html>

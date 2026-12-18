@@ -1,15 +1,14 @@
 Bedienung und Spielregeln (aktueller Teststand)
-=======================================================
 
 1. START
---------
+
 Die Anwendung besteht aus einer HTML-Datei und läuft lokal in einem
 Browser, z. B. Chrome auf Android. Keine p5.js-Bibliothek erforderlich.
 HTML-Datei öffnen. Unter „Spiel“ Klondike 52 oder Tarot 78 (Test)
 wählen. Passendes Demo-Deck auswählen oder eigene Karten laden.
 
 2. BEDIENUNG
-------------
+
 • „Neues Spiel“ mischt und verteilt die Karten neu.
 • Eine offene Karte antippen, dann den gewünschten Zielstapel antippen.
 • Eine korrekt sortierte offene Kartenfolge kann gemeinsam bewegt werden.
@@ -25,7 +24,7 @@ wählen. Passendes Demo-Deck auswählen oder eigene Karten laden.
   dem Finger (kein Drag-and-drop).
 
 3. EIGENE DECKS LADEN
---------------------
+
 „Eigene Bilder“ wählen und einen Ordner mit Kartengrafiken auswählen.
 Unterordner werden bei unterstützter Ordnerauswahl mit erfasst.
 Unterstützt werden PNG, JPG und JPEG.
@@ -47,7 +46,7 @@ Nur vollständige, passende Decks sind in der jeweiligen Spielart
 spielbar. Andere Decks können in der Übersicht angezeigt werden.
 
 4. KLONDIKE 52
---------------
+
 • 52 französische Karten; sieben Spielspalten und vier Zielstapel.
 • In den Spalten absteigend und mit wechselnder Farbe legen:
   beispielsweise schwarze 9 auf rote 10.
@@ -60,7 +59,7 @@ spielbar. Andere Decks können in der Übersicht angezeigt werden.
 • Gewonnen, wenn alle vier Zielstapel 13 Karten enthalten.
 
 5. TAROT 78 (EXPERIMENTELLE SPIELVARIANTE)
------------------------------------------
+
 • 78 Karten; acht Spielspalten, fünf Zielstapel.
 • Vier Zielstapel für w, c, s und p: 01 bis 10, p/ps, kn, q, k.
 • Fünfter Zielstapel G: Große Arkana von g 00 bis g 21.
@@ -75,7 +74,7 @@ spielbar. Andere Decks können in der Übersicht angezeigt werden.
   der G-Zielstapel 22 Karten enthalten.
 
 6. KARTENKÜRZEL / OVERLAY
--------------------------
+
 Die Beschriftungen liegen unten rechts auf offenen Kartenbildern.
   w, c: weiße Schrift auf rotem Hintergrund
   s, p: weiße Schrift auf schwarzem Hintergrund
@@ -83,14 +82,4 @@ Die Beschriftungen liegen unten rechts auf offenen Kartenbildern.
 Beispiele: „w 8“, „c kn“, „g 21“.
 Mit dem Kontrollkästchen „Kürzel“ jederzeit umschaltbar.
 
-7. AKTUELLER ENTWICKLUNGSSTAND
------------------------------
-• Demo-Klondike und Tarot-78-Testspiel vorhanden.
-• Eigene Bilddateien werden lokal eingelesen.
-• Ein Bild-URL-Cache reduziert wiederholtes Erzeugen von Bildadressen;
-  ein kurzes Neuzeichnen der Spielfläche kann trotzdem sichtbar sein.
-• Keine Speicherung des Spielstands über das Schließen der Seite hinaus.
-• Keine Drag-and-drop-Bedienung.
-• Die Tarotregeln sind eine eigens entwickelte Testvariante und
-  keine überlieferte Patience-Regel.
 • Diese README beschreibt den derzeitigen Programmstand.

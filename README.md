@@ -1,4 +1,4 @@
-Bedienung und Spielregeln (aktueller Teststand)
+# Bedienung und Spielregeln (aktueller Teststand)
 
 1. START
 
@@ -37,11 +37,12 @@ Beispiele:
 Mehrteilige Decknamen sind erlaubt, z. B. „golden dawn g 00.jpg“.
 Decks werden anhand des Namens vor Farbe und Wert gruppiert.
 
-Tarotfarben: g = Große Arkana; w = Wands/Stäbe; c = Cups/Kelche;
-             s = Swords/Schwerter; p = Pentacles/Münzen.
+Tarotfarben: g = Große Arkana; w = Wands/Stäbe; c = Cups/Kelche; s = Swords/Schwerter; p = Pentacles/Münzen.
+
 Tarot: g 00–21; je kleine Farbe 01–10, p (oder ps), kn, q, k.
-Französisch: h = Herz; d = Karo; s = Pik; cl = Kreuz;
-              je 01–10, j, q, k.
+
+Französisch: h = Herz; d = Karo; s = Pik; cl = Kreuz; je 01–10, j, q, k.
+
 Nur vollständige, passende Decks sind in der jeweiligen Spielart
 spielbar. Andere Decks können in der Übersicht angezeigt werden.
 

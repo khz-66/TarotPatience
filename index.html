@@ -51,33 +51,32 @@ $('overlay').addEventListener('change',draw);$('mode').addEventListener('change'
 $('files').addEventListener('change',e=>{rememberFolder(e.target.files);let count=0,last='',backFiles=[];for(const f of e.target.files){if(/^back\.(png|jpe?g)$/i.test(f.name)){backFiles.push(f);continue}let c=parse(f.name);if(!c)continue;if(!decks.has(c.name))decks.set(c.name,[]);let a=decks.get(c.name),idx=a.findIndex(x=>x.key===c.key),entry={...c,file:f};if(idx<0)a.push(entry);else a[idx]=entry;count++;last=c.name}for(let [name] of decks){if(name!=='demo'&&name!=='tarot-demo'&&!Array.from($('deck').options).some(o=>o.value===name))$('deck').add(new Option(name,name))}if(backFiles.length){const selectedPath=f=>f.webkitRelativePath.split('/').slice(0,-1).join('/');for(let [name,arr] of decks){if(name==='demo'||name==='tarot-demo'||!arr.length)continue;let path=selectedPath(arr[0].file);let match=backFiles.find(f=>selectedPath(f)===path);if(match)backs.set(name,match)}if(backFiles.length===1){for(let name of decks.keys())if(name!=='demo'&&name!=='tarot-demo'&&!backs.has(name))backs.set(name,backFiles[0])}}if(count){$('deck').value=last;start()}else if(backFiles.length){draw();status('Rückseite erkannt. Bitte bei Bedarf ein Deck auswählen.')}else status('Keine passenden Bilder gefunden. Beispiel: rws g 00.jpg oder back.jpg')});
 
 async function loadBundledDecks(){
- try{
-  const response=await fetch('decks/catalog.json');
-  if(!response.ok)throw new Error('Katalog '+response.status);
-  const catalog=await response.json();
-  for(const item of catalog){
-   const base='decks/'+encodeURIComponent(item.id)+'/';
-   const manifestResponse=await fetch(base+'deck.json');
-   if(!manifestResponse.ok)continue;
-   const def=await manifestResponse.json();
-   if(!Array.isArray(def.cards)||!def.cards.length)continue;
-   // Only offer the deck when the actual images are deployed.
-   const probe=await fetch(base+encodeURIComponent(def.cards[0]),{method:'HEAD'});
-   if(!probe.ok)continue;
-   const cards=[];
-   for(const entry of def.cards){
-    const parsed=parse(entry);
-    if(!parsed)continue;
-    cards.push({...parsed,file:base+encodeURIComponent(entry)});
-   }
-   if(cards.length!==def.cards.length)continue;
-   decks.set(item.id,cards);
-   if(def.back)backs.set(item.id,base+encodeURIComponent(def.back));
-   if(!Array.from($('deck').options).some(o=>o.value===item.id))
-    $('deck').add(new Option(item.name||item.id,item.id));
-  }
-  if(catalog.length)status('Mitgelieferte Decks geladen. Wähle ein Deck aus.');
- }catch(e){console.warn('Kein Web-Deckkatalog geladen:',e.message)}
+  try {
+    const response=await fetch('decks/catalog.json',{cache:'no-store'});
+    if(!response.ok)throw Error('catalog.json: HTTP '+response.status);
+    const catalog=await response.json();
+    let loaded=0;
+    for(const item of catalog){
+      try {
+        const base='decks/'+encodeURIComponent(item.id)+'/';
+        const r=await fetch(base+'deck.json',{cache:'no-store'});
+        if(!r.ok)throw Error('deck.json: HTTP '+r.status);
+        const def=await r.json();
+        if(!Array.isArray(def.cards)||!def.cards.length)throw Error('cards-Liste fehlt');
+        const cards=def.cards.map(filename=>{
+          const parsed=parse(filename);
+          if(!parsed)throw Error('Ungültiger Kartenname: '+filename);
+          return {...parsed,file:base+encodeURIComponent(filename)};
+        });
+        decks.set(item.id,cards);
+        if(def.back)backs.set(item.id,base+encodeURIComponent(def.back));
+        if(!Array.from($('deck').options).some(o=>o.value===item.id))
+          $('deck').add(new Option(item.name||def.name||item.id,item.id));
+        loaded++;
+      }catch(error){console.error('Deck '+item.id,error);status('Deck '+item.id+': '+error.message)}
+    }
+    if(loaded)status(loaded+' Web-Deck(s) verfügbar. Bitte Deck und Spielmodus auswählen.');
+  }catch(error){console.error('Web-Deckkatalog',error);status('Web-Deckkatalog: '+error.message)}
 }
 
 window.addEventListener('pagehide',()=>{for(let u of urls.values())URL.revokeObjectURL(u);urls.clear()});restoreFolder();start();loadBundledDecks();

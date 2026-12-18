@@ -1,5 +1,4 @@
-PATIENCE 52 / TAROT 78
-README – Bedienung und Spielregeln (aktueller Teststand)
+Bedienung und Spielregeln (aktueller Teststand)
 =======================================================
 
 1. START
